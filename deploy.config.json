@@ -1,0 +1,38 @@
+{
+  "deployment": {
+    "repository": "https://github.com/heyitsmichellebee/repo16.08.2025",
+    "branch": "main",
+    "autoCommit": true,
+    "autoPush": true,
+    "checkStatus": true,
+    "notifications": {
+      "onStart": true,
+      "onSuccess": true,
+      "onFailure": true
+    }
+  },
+  "github": {
+    "actions": {
+      "enabled": true,
+      "workflow": "deploy.yml",
+      "autoDeploy": true
+    },
+    "pages": {
+      "enabled": true,
+      "branch": "gh-pages",
+      "domain": ""
+    }
+  },
+  "build": {
+    "nodeVersion": "18",
+    "installDeps": true,
+    "runTests": true,
+    "buildProject": true
+  },
+  "scripts": {
+    "deploy": "./deploy.ps1",
+    "deployBash": "./deploy.sh",
+    "status": "git status",
+    "log": "git log --oneline -10"
+  }
+} 
